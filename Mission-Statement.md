@@ -1,0 +1,1 @@
+*Roll for Guild* makes playing tabletop games easier by providing a platform for connecting with other players, as well as tools for creating games, so that players can spend more time playing the games they love.
